@@ -1,0 +1,12 @@
+NAHDTopGLM 0.1.0 - preparation validation
+The R executable was unavailable. R CMD build/check/install, source parsing by R, and the R smoke tests have NOT been run.
+An independent Python reference implementation (using explicitly duplicated design only for a tiny check and an exact quadratic Lipschitz bound) checked the mathematics; it is not a test of the R implementation.
+Network penalty derivative max error: 2.9549301894249425e-10
+100 random concavity majorization checks passed
+Hidden signal population identity error: 3.122502256758253e-17
+binomial: reference outer updates=12; objective 0.64837817 -> 0.64640023; KKT=8.5e-06; descent checks passed
+poisson: reference outer updates=6; objective 0.77335507 -> 0.74482761; KKT=1.56e-06; descent checks passed
+Independent numerical reference checks passed. R code itself has NOT been executed.
+All .R source files passed a delimiter/string-balance test (not a full R syntax parse).
+The R source tarball and GitHub ZIP are manually packaged and archive integrity checked.
+GitHub CI workflow included but not executed. Before publication, confirm license and replace provisional maintainer email in DESCRIPTION.
